@@ -1,36 +1,54 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ⚛️ React Concepts — Interview Ready
 
-## Getting Started
+16 essential React concepts with live, interactive demos. Built to reinforce understanding and showcase skills for frontend interviews.
 
-First, run the development server:
+## 📚 Concepts Covered
+
+### Core Hooks
+| # | Concept | What you'll learn |
+|---|---------|------------------|
+| 01 | useState | Counter, toggle, form input, functional updater |
+| 02 | useEffect | Data fetch, cleanup, dependency array |
+| 03 | useRef | DOM focus, previous value, render count |
+| 04 | useContext | Theme switcher, avoiding prop drilling |
+| 05 | useReducer | Shopping cart with actions & reducer |
+| 06 | useMemo & useCallback | Performance optimization, memoization |
+| 07 | Custom Hooks | useFetch, useLocalStorage, useDebounce |
+
+### Patterns
+| # | Concept | What you'll learn |
+|---|---------|------------------|
+| 08 | Compound Components | Tabs & Accordion via context |
+| 09 | Render Props | Mouse tracker, data provider |
+| 10 | Higher Order Components | withAuth, withLoading |
+| 11 | Controlled vs Uncontrolled | Form input comparison |
+| 12 | Lifting State Up | Temperature converter, RGB mixer |
+
+### Advanced
+| # | Concept | What you'll learn |
+|---|---------|------------------|
+| 13 | Lazy & Suspense | Code splitting, loading fallback |
+| 14 | Error Boundary | Graceful error UI, class component lifecycle |
+| 15 | Portals | Modal & toast outside root DOM |
+| 16 | Forwarding Refs | forwardRef, useImperativeHandle |
+
+## 🛠 Tech Stack
+
+- **Next.js 15** — App Router
+- **TypeScript** — Type safety throughout
+- **Tailwind CSS** — Styling
+
+## 🏃 Run Locally
 
 ```bash
+git clone https://github.com/madhuveeraprasath-a/react-concepts
+cd react-concepts
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Built for interview prep. Each concept has a minimal, readable implementation with a key takeaway.
